@@ -1691,7 +1691,7 @@
                 "flick": 221,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2c3ef3fdb04",
                 "sdvxin": {
                     "id": "03132",
@@ -53117,7 +53117,7 @@
                 "flick": 171,
                 "charter": "継ぎ接ぎ狂ったじゃこレモン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2c4df831e3d",
                 "sdvxin": {
                     "id": "03133",
@@ -200491,7 +200491,7 @@
         "min_bpm": 40,
         "max_bpm": 170.1,
         "jacket": "22e49ceacc2f334c.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 168430,
@@ -200512,7 +200512,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2bc23ce0271",
                 "sdvxin": null
             },
@@ -200528,7 +200528,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2bc0fbe96e2",
                 "sdvxin": null
             },
@@ -200544,7 +200544,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2bc06f9e1d1",
                 "sdvxin": {
                     "id": "11030",
@@ -200563,7 +200563,7 @@
                 "flick": 47,
                 "charter": "みぞれヤナギ",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2bc599a6a07",
                 "sdvxin": {
                     "id": "11030",
@@ -200593,7 +200593,7 @@
         "min_bpm": 195,
         "max_bpm": 195,
         "jacket": "3aae93089e19306d.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 149538,
@@ -200614,7 +200614,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2bf852781af",
                 "sdvxin": null
             },
@@ -200630,7 +200630,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2bfe9c3da22",
                 "sdvxin": null
             },
@@ -200646,7 +200646,7 @@
                 "flick": 0,
                 "charter": "みぞれヤナギ",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2bfc8237999",
                 "sdvxin": {
                     "id": "11031",
@@ -200665,7 +200665,7 @@
                 "flick": 156,
                 "charter": "むにむにペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2bfe24ef42b",
                 "sdvxin": {
                     "id": "11031",
@@ -200700,7 +200700,7 @@
         "min_bpm": 186,
         "max_bpm": 186,
         "jacket": "4bf33faf916826b0.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 126451,
@@ -200721,7 +200721,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2c0b2600342",
                 "sdvxin": null
             },
@@ -200737,7 +200737,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2c0fd13f2a7",
                 "sdvxin": null
             },
@@ -200753,7 +200753,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2c0a2fa192f",
                 "sdvxin": {
                     "id": "11032",
@@ -200772,7 +200772,7 @@
                 "flick": 69,
                 "charter": "ミニミライト",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2c0d0454df2",
                 "sdvxin": {
                     "id": "11032",
@@ -200802,7 +200802,7 @@
         "min_bpm": 100,
         "max_bpm": 300,
         "jacket": "cf8515a0679b2c17.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 159840,
@@ -200823,7 +200823,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2c14d713151",
                 "sdvxin": null
             },
@@ -200839,7 +200839,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2c1a341ac23",
                 "sdvxin": null
             },
@@ -200855,7 +200855,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2c106485720",
                 "sdvxin": {
                     "id": "11033",
@@ -200874,7 +200874,7 @@
                 "flick": 120,
                 "charter": "Jako Remon",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2c18a6f3665",
                 "sdvxin": {
                     "id": "11033",
@@ -201005,7 +201005,7 @@
         "min_bpm": 109.5,
         "max_bpm": 3212,
         "jacket": "ddedc421d38027f8.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 163285,
@@ -201025,7 +201025,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2ca7173d384",
                 "sdvxin": null
             },
@@ -201041,7 +201041,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2cac1ced417",
                 "sdvxin": null
             },
@@ -201057,7 +201057,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2caa51e7746",
                 "sdvxin": {
                     "id": "11035",
@@ -201076,7 +201076,7 @@
                 "flick": 51,
                 "charter": "ミニミライト",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2cbde231d9c",
                 "sdvxin": {
                     "id": "11035",
@@ -201106,7 +201106,7 @@
         "min_bpm": 128,
         "max_bpm": 128,
         "jacket": "df8cd2008fa4ae01.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 165000,
@@ -201124,7 +201124,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2cc4d72be10",
                 "sdvxin": null
             },
@@ -201140,7 +201140,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2ccbbd0888c",
                 "sdvxin": null
             },
@@ -201156,7 +201156,7 @@
                 "flick": 0,
                 "charter": "ミストルティン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2cc3da9d38f",
                 "sdvxin": {
                     "id": "11036",
@@ -201175,7 +201175,7 @@
                 "flick": 79,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2cc747cdfad",
                 "sdvxin": {
                     "id": "11036",
@@ -201205,7 +201205,7 @@
         "min_bpm": 170,
         "max_bpm": 170,
         "jacket": "6d836ce785ed4dbd.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 121411,
@@ -201223,7 +201223,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2cf1b656896",
                 "sdvxin": null
             },
@@ -201239,7 +201239,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2cf999b55bb",
                 "sdvxin": null
             },
@@ -201255,7 +201255,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2cfc383346a",
                 "sdvxin": {
                     "id": "11039",
@@ -201274,7 +201274,7 @@
                 "flick": 91,
                 "charter": "みぞれヤナギ",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2cfb3bd29f7",
                 "sdvxin": {
                     "id": "11039",
@@ -201304,7 +201304,7 @@
         "min_bpm": 158,
         "max_bpm": 158,
         "jacket": "01d050269e5adaeb.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 126835,
@@ -201322,7 +201322,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d121455025",
                 "sdvxin": null
             },
@@ -201338,7 +201338,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン supported by ミストルティン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d1e454caa9",
                 "sdvxin": null
             },
@@ -201354,7 +201354,7 @@
                 "flick": 0,
                 "charter": "ミストルティン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d116a6920f",
                 "sdvxin": {
                     "id": "11040",
@@ -201373,7 +201373,7 @@
                 "flick": 102,
                 "charter": "Hard-Attacker",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d1d7385b5f",
                 "sdvxin": {
                     "id": "11040",
