@@ -201308,7 +201308,9 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 126835,
-        "aliases": [],
+        "aliases": [
+            "EVE"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
