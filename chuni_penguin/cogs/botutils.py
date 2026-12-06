@@ -211,13 +211,14 @@ class UtilsCog(commands.Cog, name="Utils"):
         tuple[Song, Alias | None, float]
             The third item is the similarity of the matched song.
         """
-        aliases = self.alias_cache[0][:]
-
         if (
             guild_id is not None
             and (guild_aliases := self.alias_cache.get(guild_id)) is not None
         ):
-            aliases.extend(guild_aliases)
+            aliases = guild_aliases[:]
+            aliases.extend(self.alias_cache[0])
+        else:
+            aliases = self.alias_cache[0]
 
         (_, similarity, index) = process.extractOne(
             query.lower(), [x.alias for x in aliases], scorer=fuzz.QRatio
@@ -257,13 +258,14 @@ class UtilsCog(commands.Cog, name="Utils"):
         load_charts: bool = False,
         load_global_aliases: bool = False,
     ) -> SongSearchResult:
-        aliases = self.alias_cache[0][:]
-
         if (
             guild_id is not None
             and (guild_aliases := self.alias_cache.get(guild_id)) is not None
         ):
-            aliases.extend(guild_aliases)
+            aliases = guild_aliases[:]
+            aliases.extend(self.alias_cache[0])
+        else:
+            aliases = self.alias_cache[0]
 
         (_, similarity, index) = process.extractOne(
             query.lower(), [x.alias for x in aliases], scorer=fuzz.QRatio
