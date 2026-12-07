@@ -194,7 +194,10 @@ async def update_sdvxin(logger: BoundLogger):
             for sdvxin_song in sdvxin_songs:
                 title = TITLE_MAPPING.get(sdvxin_song.title, sdvxin_song.title)
 
-                if isinstance(sdvxin_song.levels, str) and sdvxin_song.levels != "_":  # WE entries do this
+                if isinstance(sdvxin_song.levels, str):  # WE entries do this
+                    if sdvxin_song.levels == "_":
+                        continue
+
                     if sdvxin_song.levels.startswith("_"):
                         kanji = sdvxin_song.levels[1]
                         difficulty = sdvxin_song.levels[2]
