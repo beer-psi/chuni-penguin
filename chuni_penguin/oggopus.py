@@ -24,7 +24,7 @@ import discord
 from discord.oggparse import OggError
 
 try:
-    from penguin_native import crc32_ogg  # ty: ignore[import-not-found]
+    from penguin_native import crc32_ogg
 except ImportError:
     from functools import lru_cache
 

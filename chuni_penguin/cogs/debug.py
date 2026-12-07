@@ -1,4 +1,3 @@
-# ty: ignore[import-not-found]
 from datetime import UTC, datetime, timedelta
 from typing import TYPE_CHECKING
 
@@ -60,10 +59,10 @@ class DebugCog(*OPTIONAL_FEATURES, *STANDARD_FEATURES):
         )
         self._sudo_mode_until: datetime = datetime.fromtimestamp(0, tz=UTC)
 
-    async def cog_check(self, ctx: PenguinContext):
+    async def cog_check(self, ctx: PenguinContext):  # ty: ignore[incompatible-method-override]
         return await ctx.bot.is_owner(ctx.author)  # ty: ignore[invalid-argument-type]
 
-    async def cog_before_invoke(self, ctx: PenguinContext):
+    async def cog_before_invoke(self, ctx: PenguinContext):  # ty: ignore[incompatible-method-override]
         if config.dangerous.dev:  # Always allow jishaku commands in dev mode
             return
 

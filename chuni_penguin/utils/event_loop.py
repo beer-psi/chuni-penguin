@@ -4,11 +4,11 @@ import sys
 def get_loop_factory():
     try:
         if sys.platform == "win32":
-            import winloop  # ty: ignore[import-not-found]
+            import winloop
 
             return winloop.new_event_loop
 
-        import uvloop  # ty: ignore[import-not-found]
+        import uvloop
     except ImportError:
         import asyncio
 

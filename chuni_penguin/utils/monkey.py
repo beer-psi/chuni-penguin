@@ -21,7 +21,7 @@ def patch_parse_timestamp():
     import contextlib
 
     with contextlib.suppress(ImportError):
-        import ciso8601  # ty: ignore[import-not-found]
+        import ciso8601
         import discord.utils
 
         discord.utils.parse_time = (  # ty: ignore[invalid-assignment]

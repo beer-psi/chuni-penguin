@@ -590,7 +590,7 @@ class WebCog(commands.Cog, name="Web"):
         app["kamaitachi_client_secret"] = config.credentials.kamaitachi_client_secret
 
         if config.web.trust_proxy:
-            import aiohttp_remotes  # ty: ignore[import-not-found]
+            import aiohttp_remotes
 
             await aiohttp_remotes.setup(app, aiohttp_remotes.XForwardedRelaxed())
 
