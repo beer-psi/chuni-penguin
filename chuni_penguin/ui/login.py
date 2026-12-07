@@ -8,7 +8,6 @@ import httpx_aiohttp
 from discord import Interaction
 from discord.abc import MISSING
 from discord.ext.commands import Context
-from discord.utils import escape_markdown
 
 from chuni_penguin.adapters.chunithm_net._hooks import _AUTHENTICATION_URL
 from chuni_penguin.logging import logger
@@ -157,23 +156,6 @@ class LoginWithSegaIDView(discord.ui.View):
 
 class LoginFlowPageSource(EmbedPageSource):
     def __init__(self, code: str, server: str | None) -> None:
-        step_3_description = (
-            "**Step 3**:\n"
-            "(Save the [login bookmarklet](https://chuni-penguin.beerpsi.cc/bookmarklet/) if you haven't already.)\n\n"
-            'Run the login bookmarklet on the "Not found" page opened previously.\n\n'
-            "This script cannot access your Aime account! It can only access CHUNITHM-NET.\n"
-            "\n"
-        )
-
-        if code is None or server is None:
-            step_3_description += "The website will display the login command. Copy it and paste it in the bot's DMs."
-        else:
-            step_3_description += (
-                f"If the website asks for a passcode, enter **{code}**.\n"
-                f"If the website asks for a server, enter **{escape_markdown(server)}**.\n"
-            )
-
-        fragment = f"#otp={code}&server={server}" if server is not None else ""
         entries: list[discord.Embed] = [
             discord.Embed(
                 color=discord.Color.yellow(),
@@ -181,7 +163,6 @@ class LoginFlowPageSource(EmbedPageSource):
                 description=(
                     "**Step 1:**\n"
                     "Log into [CHUNITHM-NET](https://chunithm-net-eng.com) in an incognito/private window.\n"
-                    "(right click and copy link on desktop, long press and copy link on mobile)\n"
                     "\n"
                     "**Remember to enable auto login!**"
                 ),
@@ -193,7 +174,7 @@ class LoginFlowPageSource(EmbedPageSource):
                 title="How to login",
                 description=(
                     "**Step 2**:\n"
-                    f"Copy [this link](https://lng-tgk-aime-gw.am-all.net/common_auth/{fragment}) and paste it in the incognito window.\n"
+                    "Copy [this link](https://lng-tgk-aime-gw.am-all.net/common_auth/) and paste it in the incognito window.\n"
                     'The website should display "Not found".'
                 ),
             ).set_image(
@@ -202,8 +183,44 @@ class LoginFlowPageSource(EmbedPageSource):
             discord.Embed(
                 color=discord.Color.yellow(),
                 title="How to login",
-                description=step_3_description,
+                description=(
+                    "**Step 3 (Chrome, Edge, Brave, Vivaldi, Helium, and other variants)**:\n"
+                    "*(Instructions for Firefox are on the next page)*\n"
+                    "\n"
+                    "Open your browser's DevTools by pressing **Ctrl+Shift+I**, or right click anywhere on the page and choose **Inspect**.\n"
+                    "\n"
+                    'Navigate to Application -> Cookies -> https://lng-tgk-aime-gw.am-all.net -> Find the row with name "clal" -> Copy value'
+                ),
+            ).set_image(
+                url="https://chuni-penguin.beerpsi.cc/assets/images/chrome-clal.gif"
             ),
+            discord.Embed(
+                color=discord.Color.yellow(),
+                title="How to login",
+                description=(
+                    "**Step 3 (Firefox)**:\n"
+                    "\n"
+                    "Open your browser's DevTools by pressing **Ctrl+Shift+I**, or right click anywhere on the page and choose **Inspect**.\n"
+                    "\n"
+                    'Navigate to Storage -> Cookies -> https://lng-tgk-aime-gw.am-all.net -> Find the row with name "clal" -> Copy value'
+                ),
+            ).set_image(
+                url="https://chuni-penguin.beerpsi.cc/assets/images/firefox-clal.gif"
+            ),
+            discord.Embed(
+                color=discord.Color.yellow(),
+                title="How to login",
+                description=(
+                    "**Step 4**:\n"
+                    "\n"
+                    'With your "clal" cookie, run `c>login`. For example:\n'
+                    "```\n"
+                    "c>login adtg45akeecagly1f4ndgrcplavdsorv3xxsjr579bnxvjl1he7wl7hz2r1a1zse"
+                    "```\n"
+                    "\n"
+                    "(replace with the cookie value you got from step 3)"
+                )
+            )
         ]
 
         super().__init__(entries, per_page=1)
