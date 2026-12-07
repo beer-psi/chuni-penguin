@@ -5258,6 +5258,166 @@
         ]
     },
     {
+        "id": 50023,
+        "cls": "extra",
+        "name": "KING of Performai The 8th 予選① EXPERT",
+        "version": "Mate",
+        "is_duplicate_track_allowed": true,
+        "life": 50,
+        "recovery_life": 0,
+        "clear_life": 1,
+        "damage_miss": 1,
+        "damage_attack": -50,
+        "damage_justice": -50,
+        "damage_jcrit": -50,
+        "tracks": [
+            {
+                "charts": [
+                    {
+                        "song_id": 3069,
+                        "difficulty": "EXP"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2799,
+                        "difficulty": "EXP"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 465,
+                        "difficulty": "EXP"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 50024,
+        "cls": "extra",
+        "name": "KING of Performai The 8th 予選② EXPERT",
+        "version": "Mate",
+        "is_duplicate_track_allowed": true,
+        "life": 50,
+        "recovery_life": 0,
+        "clear_life": 1,
+        "damage_miss": 1,
+        "damage_attack": -50,
+        "damage_justice": -50,
+        "damage_jcrit": -50,
+        "tracks": [
+            {
+                "charts": [
+                    {
+                        "song_id": 2616,
+                        "difficulty": "EXP"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2597,
+                        "difficulty": "EXP"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2768,
+                        "difficulty": "EXP"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 50025,
+        "cls": "extra",
+        "name": "KING of Performai The 8th 予選① MASTER",
+        "version": "Mate",
+        "is_duplicate_track_allowed": true,
+        "life": 30,
+        "recovery_life": 0,
+        "clear_life": 1,
+        "damage_miss": 1,
+        "damage_attack": -30,
+        "damage_justice": -30,
+        "damage_jcrit": -30,
+        "tracks": [
+            {
+                "charts": [
+                    {
+                        "song_id": 3069,
+                        "difficulty": "MAS"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2799,
+                        "difficulty": "MAS"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 465,
+                        "difficulty": "MAS"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 50026,
+        "cls": "extra",
+        "name": "KING of Performai The 8th 予選② MASTER",
+        "version": "Mate",
+        "is_duplicate_track_allowed": true,
+        "life": 30,
+        "recovery_life": 0,
+        "clear_life": 1,
+        "damage_miss": 1,
+        "damage_attack": -30,
+        "damage_justice": -30,
+        "damage_jcrit": -30,
+        "tracks": [
+            {
+                "charts": [
+                    {
+                        "song_id": 2616,
+                        "difficulty": "MAS"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2597,
+                        "difficulty": "MAS"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2768,
+                        "difficulty": "MAS"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "id": 50027,
         "cls": "extra",
         "name": "RANDOM",
@@ -5522,6 +5682,10 @@
                         "difficulty": "MAS"
                     },
                     {
+                        "song_id": 768,
+                        "difficulty": "MAS"
+                    },
+                    {
                         "song_id": 772,
                         "difficulty": "MAS"
                     },
@@ -5551,10 +5715,6 @@
                     },
                     {
                         "song_id": 2344,
-                        "difficulty": "MAS"
-                    },
-                    {
-                        "song_id": 768,
                         "difficulty": "MAS"
                     },
                     {
