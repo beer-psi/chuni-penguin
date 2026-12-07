@@ -43062,7 +43062,7 @@
         "aliases": [
             "Monosugoi Ikioide Ke-ne",
             "Monosugoi Ke-ne Ga Monosugoi Uta",
-            "monosugoi"
+            "monosugoi keine"
         ],
         "charts": [
             {
@@ -202522,7 +202522,9 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 92444,
-        "aliases": [],
+        "aliases": [
+            "JACKY"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -202621,7 +202623,10 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 139111,
-        "aliases": [],
+        "aliases": [
+            "Zako",
+            "Loser"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -202724,7 +202729,9 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 142421,
-        "aliases": [],
+        "aliases": [
+            "Furo Hairu Profile"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -202823,7 +202830,10 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 147142,
-        "aliases": [],
+        "aliases": [
+            "SANchi Chokusou",
+            "Sanity Krush"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -203527,7 +203537,9 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 172571,
-        "aliases": [],
+        "aliases": [
+            "Conquest Challenge"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -203727,7 +203739,9 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 153658,
-        "aliases": [],
+        "aliases": [
+            "High-Voltage Girl"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -203925,7 +203939,9 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 162857,
-        "aliases": [],
+        "aliases": [
+            "Tententengokujigokugoku"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -204024,7 +204040,9 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 136341,
-        "aliases": [],
+        "aliases": [
+            "Sakkyun Light"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -204127,7 +204145,11 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 129144,
-        "aliases": [],
+        "aliases": [
+            "Stupendously Insane Flan-chan is Stupendous Song",
+            "Monosugoi Kuruttoru Flan-chan ga Monosugoi Uta",
+            "monosugoi flan-chan"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -204333,7 +204355,10 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 93480,
-        "aliases": [],
+        "aliases": [
+            "Futari no Start Button",
+            "Their Start Button"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -204531,7 +204556,9 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 140392,
-        "aliases": [],
+        "aliases": [
+            "Pirugu Ride!"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -204927,7 +204954,9 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 146739,
-        "aliases": [],
+        "aliases": [
+            "Blur Circuit"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -205125,7 +205154,9 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 156871,
-        "aliases": [],
+        "aliases": [
+            "Pleiades"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
