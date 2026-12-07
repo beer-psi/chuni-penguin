@@ -497,7 +497,7 @@ async def delete_not_in_multiple_columns(
     column_names = [c.name for c in columns]
 
     if hasattr(table, "__table__"):
-        table = table.__table__  # pyright: ignore[reportAttributeAccessIssue]
+        table = table.__table__  # ty: ignore[invalid-assignment]
 
     temp = Table(
         "temp_seeds_"
@@ -516,7 +516,7 @@ async def delete_not_in_multiple_columns(
                 reduce(
                     operator.and_,
                     [
-                        getattr(table.c, col) == getattr(temp.c, col)  # pyright: ignore[reportAttributeAccessIssue]
+                        getattr(table.c, col) == getattr(temp.c, col)  # ty: ignore[missing-union-attribute]
                         for col in column_names
                     ],
                     true(),

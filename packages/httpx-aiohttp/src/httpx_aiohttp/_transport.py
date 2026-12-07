@@ -9,7 +9,14 @@ from httpx._config import DEFAULT_LIMITS
 
 if TYPE_CHECKING:
     import ssl
-    from collections.abc import AsyncIterator, Awaitable, Callable, Iterable, Iterator
+    from collections.abc import (
+        AsyncIterator,
+        Awaitable,
+        Callable,
+        Generator,
+        Iterable,
+        Iterator,
+    )
 
     import aiohappyeyeballs
     from httpx._transports.default import SOCKET_OPTION
@@ -30,7 +37,7 @@ AIOHTTP_EXC_MAP: dict[type[aiohttp.ClientError], type[Exception]] = {
 
 
 @contextlib.contextmanager
-def map_aiohttp_exceptions() -> "Iterator[None]":
+def map_aiohttp_exceptions() -> "Generator[None]":
     global AIOHTTP_EXC_MAP
 
     try:
@@ -186,7 +193,7 @@ class AIOHTTPTransport(httpx.AsyncBaseTransport):
 
     async def get_client(self) -> aiohttp.ClientSession:
         if callable(self.client):
-            self.client = await self.client()
+            self.client = await self.client()  # ty: ignore[invalid-await]
             return self.client
 
         if isinstance(self.client, aiohttp.ClientSession):

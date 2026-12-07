@@ -36,7 +36,7 @@ from chuni_penguin.types import Difficulty, Genre, Rank
 )
 async def test_difficulty_converter(input: str, output: Difficulty):
     # Context object is not actually required for conversion
-    assert await DifficultyConverter().convert(None, input) == output  # pyright: ignore[reportArgumentType]
+    assert await DifficultyConverter().convert(None, input) == output  # ty: ignore[invalid-argument-type]
 
 
 @pytest.mark.asyncio
@@ -84,7 +84,7 @@ async def test_difficulty_converter(input: str, output: Difficulty):
 )
 async def test_genre_converter(input: str, output: Genre):
     # Context object is not actually required for conversion
-    assert await GenreConverter().convert(None, input) == output  # pyright: ignore[reportArgumentType]
+    assert await GenreConverter().convert(None, input) == output  # ty: ignore[invalid-argument-type]
 
 
 @pytest.mark.asyncio
@@ -95,26 +95,26 @@ async def test_genre_converter(input: str, output: Genre):
 )
 async def test_rank_converter(input: str, output: Rank):
     # Context object is not actually required for conversion
-    assert await RankConverter().convert(None, input) == output  # pyright: ignore[reportArgumentType]
+    assert await RankConverter().convert(None, input) == output  # ty: ignore[invalid-argument-type]
 
 
 @pytest.mark.asyncio
 async def test_level_converter():
     converter = LevelConverter()
 
-    level = await converter.convert(None, "14")  # pyright: ignore[reportArgumentType]
+    level = await converter.convert(None, "14")  # ty: ignore[invalid-argument-type]
     assert level.level == "14"
     assert level.const is None
     assert level.inferred_const == pytest.approx(14.0)
     assert level.inferred_max_const == pytest.approx(14.4)
 
-    level = await converter.convert(None, "14+")  # pyright: ignore[reportArgumentType]
+    level = await converter.convert(None, "14+")  # ty: ignore[invalid-argument-type]
     assert level.level == "14+"
     assert level.const is None
     assert level.inferred_const == pytest.approx(14.5)
     assert level.inferred_max_const == pytest.approx(14.9)
 
-    level = await converter.convert(None, "14.3")  # pyright: ignore[reportArgumentType]
+    level = await converter.convert(None, "14.3")  # ty: ignore[invalid-argument-type]
     assert level.level == "14"
     assert level.const == pytest.approx(14.3)
     assert level.inferred_const == pytest.approx(14.3)
@@ -125,29 +125,29 @@ async def test_level_converter():
 async def test_level_range_converter():
     converter = LevelRangeConverter()
 
-    level_range = await converter.convert(None, "14")  # pyright: ignore[reportArgumentType]
+    level_range = await converter.convert(None, "14")  # ty: ignore[invalid-argument-type]
     assert isinstance(level_range, Level)
 
-    level_range = await converter.convert(None, "14-14+")  # pyright: ignore[reportArgumentType]
+    level_range = await converter.convert(None, "14-14+")  # ty: ignore[invalid-argument-type]
     assert isinstance(level_range, LevelRange)
     assert level_range.min_level is not None
     assert level_range.min_level.level == "14"
     assert level_range.max_level is not None
     assert level_range.max_level.level == "14+"
 
-    level_range = await converter.convert(None, "14-")  # pyright: ignore[reportArgumentType]
+    level_range = await converter.convert(None, "14-")  # ty: ignore[invalid-argument-type]
     assert isinstance(level_range, LevelRange)
     assert level_range.min_level is not None
     assert level_range.min_level.level == "14"
     assert level_range.max_level is None
 
-    level_range = await converter.convert(None, "-14")  # pyright: ignore[reportArgumentType]
+    level_range = await converter.convert(None, "-14")  # ty: ignore[invalid-argument-type]
     assert isinstance(level_range, LevelRange)
     assert level_range.min_level is None
     assert level_range.max_level is not None
     assert level_range.max_level.level == "14"
 
-    level_range = await converter.convert(None, "14.3-14+")  # pyright: ignore[reportArgumentType]
+    level_range = await converter.convert(None, "14.3-14+")  # ty: ignore[invalid-argument-type]
     assert isinstance(level_range, LevelRange)
     assert level_range.min_level is not None
     assert level_range.min_level.const == pytest.approx(14.3)
@@ -155,4 +155,4 @@ async def test_level_range_converter():
     assert level_range.max_level.level == "14+"
 
     with pytest.raises(commands.BadArgument):
-        await converter.convert(None, "14+-14.3")  # pyright: ignore[reportArgumentType]
+        await converter.convert(None, "14+-14.3")  # ty: ignore[invalid-argument-type]
