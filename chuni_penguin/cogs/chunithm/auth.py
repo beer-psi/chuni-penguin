@@ -311,7 +311,7 @@ class AuthCog(commands.Cog, name="Auth"):
         async with ctx.typing():
             raw_jar = await self.utils.login_check(ctx.author.id)
             jar = LWPCookieJar()
-            jar._really_load(  # pyright: ignore[reportAttributeAccessIssue]
+            jar._really_load(  # ty: ignore[missing-attribute]
                 io.StringIO(raw_jar), "?", ignore_discard=False, ignore_expires=False
             )
 
@@ -336,7 +336,7 @@ class AuthCog(commands.Cog, name="Auth"):
 
         raw_jar = await self.utils.login_check(interaction.user.id)
         jar = LWPCookieJar()
-        jar._really_load(  # pyright: ignore[reportAttributeAccessIssue]
+        jar._really_load(  # ty: ignore[missing-attribute]
             io.StringIO(raw_jar), "?", ignore_discard=False, ignore_expires=False
         )
 

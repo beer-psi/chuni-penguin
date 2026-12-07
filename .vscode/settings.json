@@ -3,7 +3,7 @@
     "ruff.fixAll": true,
     "python.analysis.typeCheckingMode": "off",
     "python.languageServer": "None",
-    "basedpyright.disableLanguageServices": false,
+    "ty.disableLanguageServices": false,
     "mypy.enabled": false,
     "python.REPL.enableREPLSmartSend": false
 }

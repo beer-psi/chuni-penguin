@@ -39,7 +39,7 @@ class FriendCodeEntryModal(discord.ui.Modal, title="Friend code"):
 
     # The client attached to the interaction is definitely ChuniBot.
     @override
-    async def on_submit(self, interaction: discord.Interaction["ChuniBot"]) -> None:  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def on_submit(self, interaction: discord.Interaction["ChuniBot"]) -> None:
         if not self.friend_code.value:
             await interaction.response.send_message(
                 content="A friend code was not provided.", ephemeral=True

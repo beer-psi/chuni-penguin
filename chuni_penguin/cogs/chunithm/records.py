@@ -172,7 +172,7 @@ class RecordsCog(commands.Cog, name="Records"):
     def __init__(self, bot: "ChuniBot") -> None:
         self.bot = bot
         self.utils = self.bot.utils
-        self.autocompleters: "AutocompletersCog" = self.bot.get_cog("Autocompleters")  # type: ignore[reportGeneralTypeIssues]
+        self.autocompleters: "AutocompletersCog" = self.bot.get_cog("Autocompleters")  # ty: ignore[invalid-assignment]
 
         self.compare_context_menu = app_commands.ContextMenu(
             name="View your score", callback=self.compare_context_menu_callback
@@ -350,7 +350,7 @@ class RecordsCog(commands.Cog, name="Records"):
 
             try:
                 records = await client.get_personal_bests_on_song(song.id)
-            except (SongNotFound, ChartNotFound):
+            except SongNotFound, ChartNotFound:
                 msg = (
                     f"The song **{displayed_song}** is not available on {client.NAME}."
                 )
@@ -613,7 +613,7 @@ class RecordsCog(commands.Cog, name="Records"):
 
             try:
                 records = await client.get_personal_bests_on_song(song.id)
-            except (SongNotFound, ChartNotFound):
+            except SongNotFound, ChartNotFound:
                 msg = f"The song **{escape_markdown(song.title)}** is not available on {client.NAME}."
                 raise commands.CommandError(msg) from None
 
@@ -1132,7 +1132,7 @@ class RecordsCog(commands.Cog, name="Records"):
     )
     @app_commands.choices(
         level=[
-            *[app_commands.Choice(name=str(i), value=str(i)) for i in range(1, 7)],
+            *[app_commands.Choice(name=f"{i}", value=f"{i}") for i in range(1, 7)],
             *itertools.chain.from_iterable(
                 [
                     (
@@ -1142,19 +1142,19 @@ class RecordsCog(commands.Cog, name="Records"):
                     for i in range(7, 16)
                 ]
             ),
-        ],
+        ],  # ty: ignore[invalid-argument-type]
         difficulty=[
             app_commands.Choice(name=str(x), value=x.value)
             for x in Difficulty.__members__.values()
-        ],  # type: ignore[reportGeneralTypeIssues]
+        ],
         genre=[
             app_commands.Choice(name=str(x), value=x.value)
             for x in Genre.__members__.values()
-        ],  # type: ignore[reportGeneralTypeIssues]
+        ],
         rank=[
             app_commands.Choice(name=str(x), value=x.value)
             for x in Rank.__members__.values()
-        ],  # type: ignore[reportGeneralTypeIssues]
+        ],
         version=[
             app_commands.Choice(name=x, value=x) for x in ChunithmVersion.__args__
         ],
@@ -1208,7 +1208,7 @@ class RecordsCog(commands.Cog, name="Records"):
                     difficulty=difficulty,
                     genre=genre,
                     rank=rank,
-                    version=version,  # pyright: ignore[reportArgumentType]
+                    version=version,  # ty: ignore[invalid-argument-type]
                 )
             except ValueError as e:
                 raise commands.BadArgument(str(e)) from None
@@ -1472,8 +1472,8 @@ class RecordsCog(commands.Cog, name="Records"):
                     elif item.startswith(("clear_lamp", "clearlamp")):
                         sort_fn = lambda score: score.clear_lamp.value
                     elif item.startswith(("hp", "life")):
-                        sort_fn = (
-                            lambda score: (
+                        sort_fn = lambda score: (
+                            (
                                 score.judgements.justice
                                 + score.judgements.attack
                                 + score.judgements.miss
@@ -1507,15 +1507,17 @@ class RecordsCog(commands.Cog, name="Records"):
                     lambda score: Reversor(score.rating),
                     lambda score: Reversor(score.score),
                     lambda score: (
-                        score.judgements.justice
-                        + score.judgements.attack
-                        + score.judgements.miss
-                    )
-                    if (
-                        score.judgements is not None
-                        and score.clear_lamp != ClearLamp.failed
-                    )
-                    else math.inf,
+                        (
+                            score.judgements.justice
+                            + score.judgements.attack
+                            + score.judgements.miss
+                        )
+                        if (
+                            score.judgements is not None
+                            and score.clear_lamp != ClearLamp.failed
+                        )
+                        else math.inf
+                    ),
                     lambda score: Reversor(score.overpower),
                     lambda score: Reversor(score.combo_lamp.value),
                     lambda score: Reversor(score.clear_lamp.value),
@@ -1594,7 +1596,7 @@ class RecordsCog(commands.Cog, name="Records"):
                 leaderboard = await client.get_chart_leaderboard(
                     chart.song.id, difficulty
                 )
-            except (SongNotFound, ChartNotFound):
+            except SongNotFound, ChartNotFound:
                 msg = f"The song **{escape_markdown(chart.song.title)}** is not available on {client.NAME}."
                 raise commands.CommandError(msg) from None
 
@@ -1795,7 +1797,7 @@ class RecordsCog(commands.Cog, name="Records"):
                     profile = await client.get_minimal_profile()
                     username = profile.username
                     client_name = client.NAME
-            except (NetworkError, commands.CommandError):
+            except NetworkError, commands.CommandError:
                 username = ctx.author.display_name
                 client_name = (
                     KamaitachiAdapter.NAME if kamaitachi else ChunithmNetAdapter.NAME

@@ -230,7 +230,7 @@ class ProfileCog(commands.Cog, name="Profile"):
 
         view = ProfileView(
             ctx,
-            target,
+            target,  # ty: ignore[invalid-argument-type]
             profile,
             client.ACCENT_COLOR,
             is_supporter=cookie is not None and cookie.is_supporter,

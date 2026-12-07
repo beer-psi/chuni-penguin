@@ -33,8 +33,8 @@ class PermissionsCog(commands.Cog, name="Permissions"):
         await self._load_permissions()
 
     @override
-    async def bot_check(self, ctx: "PenguinContext") -> bool:  # pyright: ignore[reportIncompatibleMethodOverride]
-        if await self.bot.is_owner(ctx.author):
+    async def bot_check(self, ctx: "PenguinContext") -> bool:  # ty: ignore[incompatible-method-override]
+        if await self.bot.is_owner(ctx.author):  # ty: ignore[invalid-argument-type]
             return True
 
         return await self.denylist_check(ctx) and await self.permissions_check(ctx)

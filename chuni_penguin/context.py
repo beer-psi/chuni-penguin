@@ -182,16 +182,14 @@ class PenguinContext(EditTrackableContext["ChuniBot"]):
                 edit_kwargs["delete_after"] = kwargs.get("delete_after")
 
             with contextlib.suppress(discord.errors.NotFound):
-                self.response = await self.response.edit(**edit_kwargs)
+                self.response = await self.response.edit(**edit_kwargs)  # ty: ignore[invalid-argument-type]
 
                 return self.response
 
         return await self.reply(content=content, mention_author=False, **kwargs)
 
     @override
-    def typing(  # pyright: ignore[reportIncompatibleMethodOverride]
-        self, *, ephemeral: bool = False
-    ) -> Typing | DeferTyping["ChuniBot"]:
+    def typing(self, *, ephemeral: bool = False) -> Typing | DeferTyping["ChuniBot"]:
         if self.interaction is None:
             return Typing(self)
 
@@ -355,11 +353,11 @@ class PenguinGuildContext(PenguinContext):
     """Utility context class used when we know that we're in a Discord guild; for instance,
     when using @commands.guild_only()."""
 
-    author: discord.Member  # pyright: ignore[reportIncompatibleVariableOverride]
-    guild: discord.Guild  # pyright: ignore[reportIncompatibleVariableOverride]
-    channel: discord.VoiceChannel | discord.TextChannel | discord.Thread  # pyright: ignore[reportIncompatibleVariableOverride]
-    me: discord.Member  # pyright: ignore[reportIncompatibleVariableOverride]
-    prefix: str  # pyright: ignore[reportIncompatibleVariableOverride]
+    author: discord.Member  # ty: ignore[incompatible-mutable-override]
+    guild: discord.Guild  # ty: ignore[incompatible-mutable-override]
+    channel: discord.VoiceChannel | discord.TextChannel | discord.Thread  # ty: ignore[incompatible-mutable-override]
+    me: discord.Member  # ty: ignore[incompatible-mutable-override]
+    prefix: str  # ty: ignore[incompatible-mutable-override]
 
     async def ensure_voice(self) -> songbird.SongbirdClient:
         if self.voice_client is not None:
@@ -410,8 +408,9 @@ class PenguinGuildContext(PenguinContext):
                     await self.bot.wait_for(
                         "voice_state_update",
                         check=(
-                            lambda member, _, after: member == self.me
-                            and not after.suppress
+                            lambda member, _, after: (
+                                member == self.me and not after.suppress
+                            )
                         ),
                         timeout=60,
                     )

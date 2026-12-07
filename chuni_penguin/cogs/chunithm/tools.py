@@ -278,7 +278,7 @@ class ToolsCog(commands.Cog, name="Tools"):
     def __init__(self, bot: "ChuniBot") -> None:
         self.bot = bot
         self.utils = self.bot.utils
-        self.autocompleters: "AutocompletersCog" = self.bot.get_cog("Autocompleters")  # type: ignore[reportGeneralTypeIssues]
+        self.autocompleters: "AutocompletersCog" = self.bot.get_cog("Autocompleters")  # ty: ignore[invalid-assignment]
         self.http_client = self.bot.caching_http_client
         self._rng = random.Random()
 
@@ -868,9 +868,7 @@ class ToolsCog(commands.Cog, name="Tools"):
                     )
                 )
 
-                charts: Sequence[Row[Chart, int]] = (
-                    await session.execute(stmt)
-                ).all()
+                charts: Sequence[Row[Chart, int]] = (await session.execute(stmt)).all()
 
             if len(charts) == 0:
                 await ctx.reply("No charts found.", mention_author=False)
@@ -1344,7 +1342,7 @@ class ToolsCog(commands.Cog, name="Tools"):
                 await ctx.respond_or_edit(embed=embed)
             else:
                 if query is None:
-                    raise commands.MissingRequiredArgument(ctx.command.params["query"])  # pyright: ignore[reportOptionalMemberAccess]
+                    raise commands.MissingRequiredArgument(ctx.command.params["query"])  # ty: ignore[missing-union-attribute]
 
                 difficulty = await DifficultyConverter().convert(
                     ctx, difficulty_or_notecount
@@ -1529,7 +1527,11 @@ class ToolsCog(commands.Cog, name="Tools"):
             # is_error: 4xx or 5xx
             # sdvx.in redirects you to the homepage if a link is not found, so you
             # never get a 404 => follow_redirects=False and check not is_success
-            if not bg_resp.is_success or not data_resp.is_success or not bar_resp.is_success:
+            if (
+                not bg_resp.is_success
+                or not data_resp.is_success
+                or not bar_resp.is_success
+            ):
                 msg = f"Failed to fetch chart view for {chart_display_name}. Please try again later."
                 raise commands.CommandError(msg)
 

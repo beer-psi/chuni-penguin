@@ -43,7 +43,7 @@ class GuessLeaderboardPageSource(ListPageSource[Difficulty | None]):
         self.leaderboard_type: Literal["server", "global"] = "server"
 
     @override
-    async def get_page(self, page_index: int) -> Sequence[Row[int, int]]:  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def get_page(self, page_index: int) -> Sequence[Row[int, int]]:  # ty: ignore[incompatible-method-override]
         difficulty = self.entries[page_index]
 
         async with self.bot.begin_db_read() as session:
@@ -86,7 +86,7 @@ class GuessLeaderboardPageSource(ListPageSource[Difficulty | None]):
             return (await session.execute(stmt)).fetchall()
 
     @override
-    async def format_page(  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def format_page(  # ty: ignore[incompatible-method-override]
         self, menu: "PaginationView", page: Sequence[Row[int, int]]
     ) -> dict[str, Any]:
         description = ""
@@ -293,7 +293,7 @@ class RetryGameButton(
         self.seed = seed
 
     @classmethod
-    async def from_custom_id(  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def from_custom_id(  # ty: ignore[incompatible-method-override]
         cls,
         interaction: discord.Interaction,
         item: discord.ui.Button,
@@ -331,7 +331,7 @@ class RetryGameButton(
                 *[
                     # This doesn't actually need a context object, that's just how the
                     # converter interface goes.
-                    level_range_converter.convert(None, level)  # pyright: ignore[reportArgumentType]
+                    level_range_converter.convert(None, level)  # ty: ignore[invalid-argument-type]
                     for level in match["levels"].split(",")
                 ]
             )
@@ -355,7 +355,7 @@ class RetryGameButton(
         )
 
     @override
-    async def callback(self, interaction: discord.Interaction["ChuniBot"]) -> Any:  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def callback(self, interaction: discord.Interaction["ChuniBot"]) -> Any:
         if self.mode == GuessingGameType.CHARACTER_AGE:
             await interaction.response.send_message(
                 content="See you next April Fools!", ephemeral=True
@@ -456,7 +456,8 @@ class RetryGameButton(
             )
 
         async def after(e):
-            await gaming._clear_state(interaction.channel_id)  # pyright: ignore[reportArgumentType]
+            if interaction.channel_id is not None:
+                await gaming._clear_state(interaction.channel_id)
 
             if voice_channel_id is not None:
                 await gaming._clear_state(voice_channel_id)

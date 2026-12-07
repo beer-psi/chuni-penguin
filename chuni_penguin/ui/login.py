@@ -44,7 +44,7 @@ class SegaIDLoginModal(discord.ui.Modal, title="Login with SEGA ID"):
 
     # The client attached to the interaction is definitely ChuniBot.
     @override
-    async def on_submit(self, interaction: Interaction["ChuniBot"]) -> None:  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def on_submit(self, interaction: Interaction["ChuniBot"]) -> None:
         await interaction.response.defer(ephemeral=True)
 
         jar = CookieJar()

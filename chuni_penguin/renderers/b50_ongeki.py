@@ -376,7 +376,7 @@ def _render_b30_entry(
                     (B30_JACKET_WIDTH, B30_JACKET_HEIGHT), Image.Resampling.LANCZOS
                 )
 
-        except (FileNotFoundError, ValueError):
+        except FileNotFoundError, ValueError:
             # fallback to a black background if anything fails
             jacket = Image.new("RGB", (B30_JACKET_WIDTH, B30_JACKET_HEIGHT), 0)
 

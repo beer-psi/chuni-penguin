@@ -204,7 +204,7 @@ class ChuniBot(commands.AutoShardedBot):
                 )
 
     @override
-    async def get_context(  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def get_context(
         self,
         origin: discord.Message | discord.Interaction,
         *,
@@ -257,7 +257,7 @@ class ChuniBot(commands.AutoShardedBot):
 
     @property
     def utils(self) -> "UtilsCog":
-        return self.get_cog("Utils")  # pyright: ignore[reportReturnType]
+        return self.get_cog("Utils")  # ty: ignore[invalid-explicit-return]
 
     @property
     def database(self) -> "DatabaseCog":
@@ -273,11 +273,11 @@ class ChuniBot(commands.AutoShardedBot):
 
     @property
     def chunithm_networks(self) -> "NetworksCog":
-        return self.get_cog("NetworksCog")  # pyright: ignore[reportReturnType]
+        return self.get_cog("NetworksCog")  # ty: ignore[invalid-explicit-return]
 
     @property
     def permissions(self) -> "PermissionsCog":
-        return self.get_cog("Permissions")  # pyright: ignore[reportReturnType]
+        return self.get_cog("Permissions")  # ty: ignore[invalid-explicit-return]
 
     async def _close_games(self):
         gaming = cast("GamingCog | None", self.get_cog("Games"))
@@ -309,7 +309,7 @@ class ChuniBot(commands.AutoShardedBot):
 
             async with gaming.game_sessions.read() as game_sessions:
                 for session in game_sessions.values():
-                    await session.stop(self.user)  # pyright: ignore[reportArgumentType]
+                    await session.stop(self.user)  # ty: ignore[invalid-argument-type]
 
             if len(pending) > 0:
                 await asyncio.wait(pending)

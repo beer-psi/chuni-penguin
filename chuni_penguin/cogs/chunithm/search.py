@@ -38,8 +38,8 @@ if TYPE_CHECKING:
 class SearchCog(commands.Cog, name="Search"):
     def __init__(self, bot: "ChuniBot") -> None:
         self.bot = bot
-        self.utils: "UtilsCog" = bot.get_cog("Utils")  # type: ignore[reportGeneralTypeIssues]
-        self.autocompleters: "AutocompletersCog" = bot.get_cog("Autocompleters")  # type: ignore[reportGeneralTypeIssues]
+        self.utils: "UtilsCog" = bot.get_cog("Utils")  # ty: ignore[invalid-assignment]
+        self.autocompleters: "AutocompletersCog" = bot.get_cog("Autocompleters")  # ty: ignore[invalid-assignment]
 
     @override
     async def cog_load(self) -> None:
@@ -317,7 +317,7 @@ class SearchCog(commands.Cog, name="Search"):
         # If the person is not an alias manager, we already know that this
         # command must be run in a guild.
         bypass_ownership_check: bool = (
-            is_alias_manager or ctx.author.guild_permissions.manage_guild  # pyright: ignore[reportAttributeAccessIssue]
+            is_alias_manager or ctx.author.guild_permissions.manage_guild  # ty: ignore[missing-union-attribute]
         )
 
         async with ctx.typing():

@@ -153,8 +153,8 @@ def config_dec_hook(ty: type, obj: Any):
     # Handle generic types - these have __args__ for parameters and __origin__ for the
     # original type
     try:
-        ty_arg = ty.__args__[0] if len(ty.__args__) > 0 else None
-        ty = ty.__origin__
+        ty_arg = ty.__args__[0] if len(ty.__args__) > 0 else None  # ty: ignore[missing-attribute]
+        ty = ty.__origin__  # ty: ignore[missing-attribute]
     except AttributeError:
         ty_arg = None
 

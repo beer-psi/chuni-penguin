@@ -105,7 +105,7 @@ class ChunithmNetAdapter(NetworkAdapter):
             event_hooks["request"] = [acquire_ratelimit(limiter)]
 
         self._jar = LWPCookieJar(policy=DefaultCookiePolicy(hide_cookie2=True))
-        self._jar._really_load(  # type: ignore[reportAttributeAccessIssue]
+        self._jar._really_load(  # ty: ignore[missing-attribute]
             io.StringIO(lwp_cookie_jar),
             "?",
             ignore_discard=False,

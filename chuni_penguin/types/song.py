@@ -11,8 +11,8 @@ except ImportError:
     from enum import Enum, EnumMeta
 
 
-class DifficultyEnumMeta(EnumMeta):  # pyright: ignore[reportGeneralTypeIssues]
-    def __call__(cls, value: str | int) -> "Difficulty":  # pyright: ignore[reportSelfClsParameterName]
+class DifficultyEnumMeta(EnumMeta):  # ty: ignore[unsupported-base]
+    def __call__(cls, value: str | int) -> "Difficulty":
         if isinstance(value, int):
             return super().__call__(value)
 
@@ -35,7 +35,7 @@ class DifficultyEnumMeta(EnumMeta):  # pyright: ignore[reportGeneralTypeIssues]
         raise ValueError(msg)
 
 
-class Difficulty(Enum, metaclass=DifficultyEnumMeta):
+class Difficulty(Enum, metaclass=DifficultyEnumMeta):  # ty: ignore[conflicting-metaclass]
     basic = 0
     advanced = 1
     expert = 2

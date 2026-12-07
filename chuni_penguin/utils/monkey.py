@@ -1,5 +1,5 @@
 # pyright: reportAttributeAccessIssue=false
-from typing import TYPE_CHECKING, Any
+from typing import TYPE_CHECKING, Any, no_type_check
 
 if TYPE_CHECKING:
     import asyncio
@@ -14,20 +14,20 @@ def patch_json():
     from .json import json_dumps, json_loads
 
     discord.utils._from_json = json_loads
-    discord.utils._to_json = json_dumps
+    discord.utils._to_json = json_dumps  # ty: ignore[invalid-assignment]
 
 
 def patch_parse_timestamp():
     import contextlib
 
     with contextlib.suppress(ImportError):
-        import ciso8601  # pyright: ignore[reportMissingImports]
+        import ciso8601  # ty: ignore[import-not-found]
         import discord.utils
 
-        discord.utils.parse_time = (
-            lambda timestamp: None
-            if timestamp is None
-            else ciso8601.parse_datetime(timestamp)
+        discord.utils.parse_time = (  # ty: ignore[invalid-assignment]
+            lambda timestamp: (
+                None if timestamp is None else ciso8601.parse_datetime(timestamp)
+            )
         )
 
 
@@ -37,6 +37,7 @@ def patch_http_use_proxy(proxy: str):
     discord.http.Route.BASE = f"{proxy}/api/v{discord.http.INTERNAL_API_VERSION}"
 
 
+@no_type_check
 def patch_gateway_use_proxy(proxy: str):
     import asyncio
     import concurrent.futures

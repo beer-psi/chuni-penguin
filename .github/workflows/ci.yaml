@@ -50,7 +50,7 @@ jobs:
           RUFF_OUTPUT_FORMAT: "github"
 
       - name: "Type checking"
-        run: "uv run basedpyright"
+        run: "uv run ty check"
 
       - name: "Run tests"
         run: |

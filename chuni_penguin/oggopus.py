@@ -24,7 +24,7 @@ import discord
 from discord.oggparse import OggError
 
 try:
-    from penguin_native import crc32_ogg  # pyright: ignore[reportMissingImports]
+    from penguin_native import crc32_ogg  # ty: ignore[import-not-found]
 except ImportError:
     from functools import lru_cache
 
@@ -673,7 +673,7 @@ def generate_waveform(fp: IO[bytes], duration: float):
     if not any(wave >= 128 for wave in waveform):
         waveform = bytearray([wave * 2 for wave in waveform])
 
-    if fp.seekable:
+    if fp.seekable():
         fp.seek(pos)
 
     return base64.b64encode(waveform).decode("ascii")

@@ -202,7 +202,7 @@ class ShowCharacterAgeAnswerState(GuessingGameState):
             color=color,
             description=(
                 f"**Age**: {escape_markdown(self.character.age_text)}\n"
-                f"**Accepted answers**: {', '.join([str(a) for a in self.character.ages])}"  # pyright: ignore[reportOptionalIterable]
+                f"**Accepted answers**: {', '.join([str(a) for a in self.character.ages])}"  # ty: ignore[not-iterable]
             ),
         )
         # embed.set_image(url="attachment://image.webp")

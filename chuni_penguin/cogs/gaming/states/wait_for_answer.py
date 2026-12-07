@@ -185,7 +185,7 @@ class WaitForCharacterAgeAnswerState(GuessingGameSkippableState):
     async def __call__(self) -> "GuessingGameState | None":
         try:
             self._task = self.session.create_wait_for_answer_task(
-                create_character_age_answer_check(self.character.ages)  # pyright: ignore[reportArgumentType]
+                create_character_age_answer_check(self.character.ages)  # ty: ignore[invalid-argument-type]
             )
 
             start_time = time.perf_counter_ns()

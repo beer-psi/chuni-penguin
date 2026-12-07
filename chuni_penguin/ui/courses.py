@@ -185,7 +185,7 @@ class CourseViewSongsButton(discord.ui.Button):
 
         super().__init__(style=discord.ButtonStyle.primary, label="Songs")
 
-    async def callback(self, interaction: discord.Interaction["ChuniBot"]) -> Any:  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def callback(self, interaction: discord.Interaction["ChuniBot"]) -> Any:
         assert isinstance(self.view, CourseListView)
 
         back_to_list = BackToCourseListButton()

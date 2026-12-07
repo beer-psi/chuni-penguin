@@ -71,7 +71,7 @@ logger: BoundLogger = structlog.get_logger("chuni_penguin")
 
 
 def logged_prefix_command(coro: "CommandCallback[CogT, ContextT, P, T]"):
-    @functools.wraps(coro)  # pyright: ignore[reportArgumentType]
+    @functools.wraps(coro)  # ty: ignore[invalid-argument-type]
     async def callback(self: "CogT", ctx: "ContextT", *args, **kwargs):
         structlog.contextvars.clear_contextvars()
         structlog.contextvars.bind_contextvars(
@@ -83,7 +83,7 @@ def logged_prefix_command(coro: "CommandCallback[CogT, ContextT, P, T]"):
         start_time_ns = time.perf_counter_ns()
 
         try:
-            return await coro(self, ctx, *args, **kwargs)  # pyright: ignore[reportCallIssue]
+            return await coro(self, ctx, *args, **kwargs)  # ty: ignore[invalid-argument-type]
         except Exception:
             command_failed = True
             raise
@@ -110,7 +110,7 @@ def logged_prefix_command(coro: "CommandCallback[CogT, ContextT, P, T]"):
 
 
 def logged_app_command(coro: "AppCommandCallback[GroupT, P, T]"):
-    @functools.wraps(coro)  # pyright: ignore[reportArgumentType]
+    @functools.wraps(coro)  # ty: ignore[invalid-argument-type]
     async def callback(
         self: "GroupT", interaction: "Interaction[Any]", *args, **kwargs
     ):
@@ -126,7 +126,7 @@ def logged_app_command(coro: "AppCommandCallback[GroupT, P, T]"):
         start_time_ns = time.perf_counter_ns()
 
         try:
-            return await coro(self, interaction, *args, **kwargs)  # pyright: ignore[reportCallIssue]
+            return await coro(self, interaction, *args, **kwargs)  # ty: ignore[invalid-argument-type]
         except Exception:
             command_failed = True
             raise

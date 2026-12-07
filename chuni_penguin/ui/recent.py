@@ -54,9 +54,9 @@ class RecentRecordsPageSource(ListPageSource[list["RecentScore"]]):
         self.synthesis_alt_jacket = synthesis_alt_jacket
 
     @override
-    async def format_page(  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def format_page(
         self, menu: "PaginationView", page: list[list["RecentScore"]]
-    ) -> dict[str, Any]:
+    ) -> dict[str, Any]:  # ty: ignore[incompatible-method-override]
         scores = page[0]
         embeds: list[discord.Embed] = [
             ScoreCardEmbed(s, synthesis_alt_jacket=self.synthesis_alt_jacket)

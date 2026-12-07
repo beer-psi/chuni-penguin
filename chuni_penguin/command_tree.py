@@ -70,7 +70,7 @@ class PenguinCommandTree(CommandTree["ChuniBot"]):
 
             return False
 
-        if await interaction.client.is_owner(interaction.user):
+        if await interaction.client.is_owner(interaction.user):  # ty: ignore[invalid-argument-type]
             return True
 
         ban_entry, server_name = interaction.client.permissions.get_denylist_entry(

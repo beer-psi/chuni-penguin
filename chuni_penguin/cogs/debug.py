@@ -1,3 +1,4 @@
+# ty: ignore[import-not-found]
 from datetime import UTC, datetime, timedelta
 from typing import TYPE_CHECKING
 
@@ -27,7 +28,7 @@ class DebugTOTPEntryModal(discord.ui.Modal, title="Enter TOTP"):
         self.view = view
         self.interaction: discord.Interaction = MISSING
 
-    async def on_submit(self, interaction: discord.Interaction["ChuniBot"], /) -> None:  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def on_submit(self, interaction: discord.Interaction["ChuniBot"], /) -> None:
         await interaction.response.defer(ephemeral=True)
 
         self.interaction = interaction
@@ -60,7 +61,7 @@ class DebugCog(*OPTIONAL_FEATURES, *STANDARD_FEATURES):
         self._sudo_mode_until: datetime = datetime.fromtimestamp(0, tz=UTC)
 
     async def cog_check(self, ctx: PenguinContext):
-        return await ctx.bot.is_owner(ctx.author)
+        return await ctx.bot.is_owner(ctx.author)  # ty: ignore[invalid-argument-type]
 
     async def cog_before_invoke(self, ctx: PenguinContext):
         if config.dangerous.dev:  # Always allow jishaku commands in dev mode

@@ -14,7 +14,6 @@ class AddArgumentKwargs(TypedDict, Generic[_T]):
     default: NotRequired[Any]
     type: NotRequired[
         Callable[[str], Any | Awaitable[Any]]
-        | argparse.FileType
         | str
         | type[commands.Converter]
         | commands.Converter

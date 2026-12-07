@@ -57,7 +57,7 @@ class KamaitachiCog(commands.Cog, name="Kamaitachi"):
             raise ValueError(msg)
 
         self.bot = bot
-        self.utils: "UtilsCog" = bot.get_cog("Utils")  # type: ignore[reportGeneralTypeIssues]
+        self.utils: "UtilsCog" = bot.get_cog("Utils")  # ty: ignore[invalid-assignment]
 
         self.kt_client_id = kt_client_id
         self.kt_client_secret = kt_client_secret
@@ -359,7 +359,7 @@ class KamaitachiCog(commands.Cog, name="Kamaitachi"):
                 )
                 data = msgspec.json.decode(resp.content, type=KTBatchManualResponse)
             except Exception as e:  # noqa: BLE001
-                events: "EventsCog" = ctx.bot.get_cog("Events")  # pyright: ignore[reportAssignmentType]
+                events: "EventsCog" = ctx.bot.get_cog("Events")  # ty: ignore[invalid-assignment]
                 embed, delete_after = await events._construct_error_embed(
                     ctx, ctx.command.name if ctx.command else None, e
                 )

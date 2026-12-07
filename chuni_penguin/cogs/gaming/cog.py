@@ -27,7 +27,7 @@ from chuni_penguin.utils import AsyncRWLockMapping, shlex_split
 from ._session import GuessingGameSession, GuessingGameType
 
 if TYPE_CHECKING:
-    from bot import ChuniBot
+    from chuni_penguin.bot import ChuniBot
 
 
 @dataclass(slots=True)

@@ -1,6 +1,6 @@
 {
     "recommendations": [
-        "detachhead.basedpyright",
+        "astral-sh.ty",
         "charliermarsh.ruff"
     ],
     "unwantedRecommendations": [

@@ -84,9 +84,9 @@ class HishelMsgspecSerializer(hishel.BaseSerializer):
         )
 
     @override
-    def loads(  # pyright: ignore[reportIncompatibleMethodOverride]
+    def loads(
         self, data: bytes
-    ) -> tuple[httpcore.Response, httpcore.Request, hishel._serializers.Metadata]:
+    ) -> tuple[httpcore.Response, httpcore.Request, hishel._serializers.Metadata]:  # ty: ignore[incompatible-method-override]
         full = self._decoder.decode(data)
         response_data = full.response
         request_data = full.request

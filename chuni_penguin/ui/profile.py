@@ -91,7 +91,7 @@ class PersistentHideFriendCodeButton(
 
     @classmethod
     @override
-    async def from_custom_id(  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def from_custom_id(  # ty: ignore[incompatible-method-override]
         cls,
         interaction: Interaction,
         item: discord.ui.Button,
@@ -135,7 +135,7 @@ class PersistentSendFriendRequestButton(
 
     @classmethod
     @override
-    async def from_custom_id(  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def from_custom_id(  # ty: ignore[incompatible-method-override]
         cls,
         interaction: Interaction,
         item: discord.ui.Button,
@@ -148,7 +148,7 @@ class PersistentSendFriendRequestButton(
         return cls(user_id, friend_code, name)
 
     @override
-    async def callback(self, interaction: Interaction["ChuniBot"]):  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def callback(self, interaction: Interaction["ChuniBot"]):
         await handle_add_friend_interaction(
             interaction,
             self.user_id,
@@ -347,7 +347,7 @@ class ProfileView(PenguinView):
 
     @discord.ui.button(label="Show friend code")
     async def show_hide_friend_code(
-        self, interaction: Interaction, button: discord.ui.Button
+        self, interaction: Interaction["ChuniBot"], button: discord.ui.Button
     ):
         if not await super().interaction_check(interaction):
             return

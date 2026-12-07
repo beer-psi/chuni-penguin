@@ -3,9 +3,8 @@ import contextlib
 import decimal
 import io
 import tempfile
-from collections.abc import AsyncIterator
 from functools import total_ordering
-from typing import IO, TYPE_CHECKING, Any, Literal, TypeVar, overload
+from typing import IO, TYPE_CHECKING, Any, AsyncGenerator, Literal, TypeVar, overload
 from zoneinfo import ZoneInfo
 
 from discord.ext.commands.view import StringView
@@ -81,9 +80,9 @@ class Reversor:
 
     def __lt__(self, value: object, /) -> bool:
         if isinstance(value, Reversor):
-            return value.obj < self.obj  # pyright: ignore[reportOperatorIssue]
+            return value.obj < self.obj  # ty: ignore[unsupported-operator]
 
-        return value < self.obj  # pyright: ignore[reportOperatorIssue]
+        return value < self.obj  # ty: ignore[unsupported-operator]
 
 
 @overload
@@ -98,7 +97,7 @@ def AsyncTemporaryFile(
     dir: str | None = None,
     *,
     errors: str | None = None,
-) -> AsyncIterator[io.TextIOWrapper]: ...
+) -> AsyncGenerator[io.TextIOWrapper]: ...
 
 
 @overload
@@ -113,7 +112,7 @@ def AsyncTemporaryFile(
     dir: str | None = None,
     *,
     errors: str | None = None,
-) -> AsyncIterator[io.FileIO]: ...
+) -> AsyncGenerator[io.FileIO]: ...
 
 
 @overload
@@ -127,7 +126,7 @@ def AsyncTemporaryFile(
     prefix: str | None = None,
     dir: str | None = None,
     errors: str | None = None,
-) -> AsyncIterator[io.FileIO]: ...
+) -> AsyncGenerator[io.FileIO]: ...
 
 
 @overload
@@ -142,7 +141,7 @@ def AsyncTemporaryFile(
     dir: str | None = None,
     *,
     errors: str | None = None,
-) -> AsyncIterator[io.BufferedWriter]: ...
+) -> AsyncGenerator[io.BufferedWriter]: ...
 
 
 @overload
@@ -157,7 +156,7 @@ def AsyncTemporaryFile(
     dir: str | None = None,
     *,
     errors: str | None = None,
-) -> AsyncIterator[io.BufferedReader]: ...
+) -> AsyncGenerator[io.BufferedReader]: ...
 
 
 @overload
@@ -172,7 +171,7 @@ def AsyncTemporaryFile(
     dir: str | None = None,
     *,
     errors: str | None = None,
-) -> AsyncIterator[io.BufferedRandom]: ...
+) -> AsyncGenerator[io.BufferedRandom]: ...
 
 
 @contextlib.asynccontextmanager
@@ -186,7 +185,7 @@ async def AsyncTemporaryFile(
     dir: str | None = None,
     *,
     errors: str | None = None,
-) -> AsyncIterator[IO[Any]]:
+) -> AsyncGenerator[IO[Any]]:
     """
     A :class:`tempfile.TemporaryFile` that is opened and closed asynchronously.
     """

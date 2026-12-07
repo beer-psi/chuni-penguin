@@ -148,7 +148,7 @@ class KamaitachiAdapter(NetworkAdapter):
 
         if len(results) == 1:
             # SQL query assure that tachi_chart_id cannot be None
-            return results[0].tachi_chart_id  # pyright: ignore[reportReturnType]
+            return results[0].tachi_chart_id  # ty: ignore[invalid-explicit-return]
 
         if song_id >= 8000:
             resolver = {
@@ -189,7 +189,7 @@ class KamaitachiAdapter(NetworkAdapter):
             raise SongNotFound(msg)
 
         # SQL query assures that tachi_chart_id cannot be None
-        return chart_ids  # pyright: ignore[reportReturnType]
+        return chart_ids  # ty: ignore[invalid-explicit-return]
 
     async def get_minimal_profile(self) -> Profile:
         resp = await self._client.get("/api/v1/users/me")

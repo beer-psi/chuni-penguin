@@ -49,7 +49,7 @@ class AddToFavoritesButton(
 
     @classmethod
     @override
-    async def from_custom_id(  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def from_custom_id(  # ty: ignore[incompatible-method-override]
         cls,
         interaction: discord.Interaction,
         item: discord.ui.Button,
@@ -60,7 +60,7 @@ class AddToFavoritesButton(
         return cls(song_id)
 
     @override
-    async def callback(self, interaction: discord.Interaction["ChuniBot"]):  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def callback(self, interaction: discord.Interaction["ChuniBot"]):
         await interaction.response.defer(ephemeral=True, thinking=True)
 
         try:
@@ -80,9 +80,9 @@ class AddToFavoritesButton(
 
                 await interaction.followup.send("Added the song to your favorites.")
         except Exception as e:  # noqa: BLE001
-            events: "EventsCog" = interaction.client.get_cog("Events")  # pyright: ignore[reportAssignmentType]
+            events: "EventsCog" = interaction.client.get_cog("Events")  # ty: ignore[invalid-assignment]
             app_command_error = discord.app_commands.errors.AppCommandError()
-            app_command_error.original = e  # pyright: ignore[reportAttributeAccessIssue]
+            app_command_error.original = e  # ty: ignore[missing-attribute]
 
             await events.tree_on_error(interaction, app_command_error)
 
@@ -292,7 +292,7 @@ class VoiceCog(commands.Cog, name="Voice"):
                 if (
                     ctx.author != session.ctx.author
                     and ctx.guild is not None
-                    and not ctx.author.guild_permissions.manage_guild  # pyright: ignore[reportAttributeAccessIssue]
+                    and not ctx.author.guild_permissions.manage_guild  # ty: ignore[missing-union-attribute]
                 ):
                     msg = "You cannot stop a game unless you started it or have the Manage Server permission."
                     raise commands.CommandError(msg)

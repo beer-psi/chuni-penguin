@@ -55,7 +55,7 @@ class FlagCommand(commands.Command[CogT, P, T]):
 
         try:
             arguments: list[tuple[tuple[str, ...], AddArgumentKwargs]] = (
-                func.__ext_flags_arguments__  # pyright: ignore[reportFunctionMemberAccess]
+                func.__ext_flags_arguments__  # ty: ignore[missing-attribute]
             )
         except AttributeError:
             arguments = []
@@ -66,7 +66,7 @@ class FlagCommand(commands.Command[CogT, P, T]):
         parser = DiscordArguments(ctx=ctx)
 
         for name_or_flags, kwargs in self.arguments:
-            parser.add_argument(*name_or_flags, **kwargs)  # pyright: ignore[reportArgumentType]
+            parser.add_argument(*name_or_flags, **kwargs)  # ty: ignore[invalid-argument-type]
 
         return parser
 

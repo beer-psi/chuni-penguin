@@ -11,7 +11,7 @@ from collections.abc import (
     ValuesView,
 )
 from types import TracebackType
-from typing import Any, Generic, Self, TypeVar, override
+from typing import Any, Generic, Self, TypeVar, overload, override
 
 T = TypeVar("T", bound=contextlib.AbstractAsyncContextManager)
 KT = TypeVar("KT")
@@ -183,7 +183,7 @@ class AsyncRWLockMappingWriteGuard(
         return self._inner.clear()
 
     @override
-    def pop(self, key: KT, /, default: T | VT = MISSING) -> T | VT:  # pyright: ignore[reportIncompatibleMethodOverride]
+    def pop(self, key: KT, /, default: T | VT = MISSING) -> T | VT:
         self._ensure_locked()
 
         if default is MISSING:
@@ -196,10 +196,18 @@ class AsyncRWLockMappingWriteGuard(
         self._ensure_locked()
         return self._inner.popitem()
 
+    @overload
+    def setdefault(self, key: KT, default: VT) -> VT: ...
+
+    @overload
+    def setdefault[T](
+        self: AsyncRWLockMappingWriteGuard[KT, T | None], key: KT, default: None
+    ) -> T | None: ...
+
     @override
-    def setdefault(self, key: KT, default: T | None = None, /) -> T | None:  # pyright: ignore[reportIncompatibleMethodOverride, reportInconsistentOverload]
+    def setdefault(self, key: KT, default: VT | None = None, /) -> VT | None:
         self._ensure_locked()
-        return self._inner.setdefault(key, default)  # pyright: ignore[reportArgumentType, reportReturnType]
+        return self._inner.setdefault(key, default)  # ty: ignore[no-matching-overload]
 
     @override
     def update(self, mapping_or_iterable=MISSING, /, **kwargs):

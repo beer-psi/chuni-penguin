@@ -3,7 +3,7 @@ from typing import TYPE_CHECKING
 from .cog import GamingCog
 
 if TYPE_CHECKING:
-    from bot import ChuniBot
+    from chuni_penguin.bot import ChuniBot
 
 
 async def setup(bot: "ChuniBot") -> None:

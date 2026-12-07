@@ -305,7 +305,7 @@ class VersionConverter(commands.Converter[ChunithmVersion]):
             argument_upper = f"{argument_upper[:-1]} PLUS"
 
         if argument_upper in ChunithmVersion.__args__:
-            return argument_upper  # pyright: ignore[reportReturnType]
+            return argument_upper  # ty: ignore[invalid-explicit-return]
 
         if argument_upper.startswith("ORIGIN"):
             return "CHUNITHM PLUS" if argument_upper.endswith("PLUS") else "CHUNITHM"

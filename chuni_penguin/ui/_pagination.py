@@ -1,9 +1,9 @@
+import abc
 from collections.abc import Sequence
 from typing import (
     TYPE_CHECKING,
     Any,
     Generic,
-    Protocol,
     TypeVar,
     override,
 )
@@ -24,7 +24,7 @@ PageItemT = TypeVar("PageItemT")
 FormatPageReturn = MessageKwargs | str | discord.Embed
 
 
-class PageSourceProtocol(Protocol, Generic[PageT]):
+class PageSourceProtocol(abc.ABC, Generic[PageT]):
     __slots__ = ("__prepared",)
 
     async def _prepare_once(self) -> Any:
@@ -37,9 +37,16 @@ class PageSourceProtocol(Protocol, Generic[PageT]):
     async def prepare(self) -> Any:
         pass
 
+    @abc.abstractmethod
     def is_paginating(self) -> bool: ...
+
+    @abc.abstractmethod
     def get_max_pages(self) -> int | None: ...
+
+    @abc.abstractmethod
     async def get_page(self, page_index: int) -> PageT: ...
+
+    @abc.abstractmethod
     async def format_page(
         self, menu: "PaginationView", page: PageT
     ) -> FormatPageReturn: ...
@@ -85,7 +92,7 @@ class JumpToPageModal(discord.ui.Modal, title="Jump to page"):
         super().__init__()
         self.view = view
 
-    async def on_submit(self, interaction: Interaction["ChuniBot"], /) -> None:  # pyright: ignore[reportIncompatibleMethodOverride]
+    async def on_submit(self, interaction: Interaction["ChuniBot"], /) -> None:
         assert isinstance(self.page.component, discord.ui.TextInput)
 
         try:

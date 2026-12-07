@@ -1,4 +1,4 @@
-# pyright: reportOptionalMemberAccess=false, reportOptionalSubscript=false, reportArgumentType=false
+# ty: ignore[invalid-argument-type, missing-union-attribute]
 import calendar
 import logging
 import re

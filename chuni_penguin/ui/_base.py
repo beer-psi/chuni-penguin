@@ -7,6 +7,7 @@ from typing import (
     Any,
     Generic,
     NotRequired,
+    TypeAlias,
     TypedDict,
     TypeVar,
     cast,
@@ -19,10 +20,15 @@ from chuni_penguin.config import config
 from chuni_penguin.logging import logger
 
 if TYPE_CHECKING:
+    from ty_extensions import Intersection
+
+    from chuni_penguin.bot import ChuniBot
     from chuni_penguin.cogs.events import EventsCog
     from chuni_penguin.context import PenguinContext
 
 ContextT = TypeVar("ContextT", bound="PenguinContext", covariant=True)
+AnyView = discord.ui.View | discord.ui.LayoutView
+MixedView: TypeAlias = "Intersection[PenguinViewMixin[ContextT], AnyView]"
 
 
 class MessageKwargs(TypedDict):
@@ -30,10 +36,12 @@ class MessageKwargs(TypedDict):
     embed: NotRequired[discord.Embed | None]
     embeds: NotRequired[Sequence[discord.Embed]]
     files: NotRequired[Sequence[discord.File]]
+    attachments: NotRequired[Sequence[discord.File]]
     suppress_embeds: NotRequired[bool]
     delete_after: NotRequired[float | None]
     allowed_mentions: NotRequired[discord.AllowedMentions | None]
-    view: NotRequired[discord.ui.View | discord.ui.LayoutView]
+    view: NotRequired[AnyView]
+    suppress: NotRequired[bool]
 
 
 class PenguinViewMixin(Generic[ContextT]):
@@ -51,51 +59,61 @@ class PenguinViewMixin(Generic[ContextT]):
 
         # This will either be a discord.ui.View or discord.ui.LayoutView
         # depending on what you inherited it from.
-        self.message = await self.ctx.respond_or_edit(  # pyright: ignore[reportCallIssue]
+        self.message = await self.ctx.respond_or_edit(
             **kwargs,
-            view=self,  # pyright: ignore[reportArgumentType]
+            view=self,
             ephemeral=ephemeral,
-        )
-        return self.message  # pyright: ignore[reportReturnType]
+        )  # ty: ignore[no-matching-overload]
+        return self.message
 
-    async def start_from(self, message: discord.Message, *, content: str | None = None):
+    async def start_from(
+        self: MixedView[ContextT],
+        message: discord.Message,
+        *,
+        content: str | None = None,
+    ):
         kwargs = await self._before_start(content=content)
 
         # Change some key names when unpacking kwargs into Message.edit
         if "suppress_embeds" in kwargs:
-            kwargs["suppress"] = kwargs["suppress_embeds"]  # pyright: ignore[reportGeneralTypeIssues]
+            kwargs["suppress"] = kwargs["suppress_embeds"]
             del kwargs["suppress_embeds"]
 
         if "files" in kwargs:
-            kwargs["attachments"] = kwargs["files"]  # pyright: ignore[reportGeneralTypeIssues]
+            kwargs["attachments"] = kwargs["files"]
             del kwargs["files"]
 
         # self will either be a discord.ui.View or discord.ui.LayoutView
         # depending on what you inherited it from.
-        kwargs["view"] = self  # pyright: ignore[reportGeneralTypeIssues]
+        kwargs["view"] = self
         kwargs["allowed_mentions"] = discord.AllowedMentions.none()
 
         self.message = message
 
         # suppress_embeds kwarg has already been fixed above.
-        await message.edit(**kwargs)  # pyright: ignore[reportCallIssue]
+        await message.edit(**kwargs)  # ty: ignore[unknown-argument]
 
     async def start_in(
-        self, messageable: discord.abc.Messageable, *, content: str | None = None
+        self: MixedView[ContextT],
+        messageable: discord.abc.Messageable,
+        *,
+        content: str | None = None,
     ) -> discord.Message:
         kwargs = await self._before_start(content=content)
 
         # self will either be a discord.ui.View or discord.ui.LayoutView
         # depending on what you inherited it from.
-        kwargs["view"] = self  # pyright: ignore[reportGeneralTypeIssues]
+        kwargs["view"] = self
 
         # Same reason as above.
-        self.message = await messageable.send(**kwargs)  # pyright: ignore[reportCallIssue, reportArgumentType]
-        return self.message  # pyright: ignore[reportReturnType]
+        self.message = await messageable.send(**kwargs)  # ty: ignore[no-matching-overload]
+        return self.message
 
-    async def interaction_check(self, interaction: discord.Interaction, /) -> bool:
+    async def interaction_check(
+        self: MixedView[ContextT], interaction: discord.Interaction["ChuniBot"], /
+    ) -> bool:
         if interaction.user.id == self.ctx.author.id or await self.ctx.bot.is_owner(
-            interaction.user
+            interaction.user  # ty: ignore[invalid-argument-type]
         ):
             return True
 
@@ -106,8 +124,8 @@ class PenguinViewMixin(Generic[ContextT]):
         return False
 
     async def on_error(
-        self,
-        interaction: discord.Interaction,
+        self: MixedView[ContextT],
+        interaction: discord.Interaction["ChuniBot"],
         error: Exception,
         item: discord.ui.Item[Any],
         /,
@@ -118,7 +136,7 @@ class PenguinViewMixin(Generic[ContextT]):
         events_cog = cast("EventsCog | None", interaction.client.get_cog("Events"))
 
         if events_cog is not None:
-            embed, _ = await events_cog._construct_error_embed(interaction, None, error)  # pyright: ignore[reportArgumentType]
+            embed, _ = await events_cog._construct_error_embed(interaction, None, error)
 
             if embed.description is not None:
                 with contextlib.suppress(discord.NotFound):
@@ -164,7 +182,9 @@ class PenguinViewMixin(Generic[ContextT]):
         if events_cog is not None:
             await events_cog._submit_error_to_webhook(interaction, error)
 
-    async def edit_message(self, interaction: discord.Interaction, **kwargs: Any):
+    async def edit_message(
+        self: MixedView[ContextT], interaction: discord.Interaction, **kwargs: Any
+    ):
         if interaction.response.is_done() and self.message is not None:
             if "suppress_embeds" in kwargs:
                 kwargs["suppress"] = kwargs["suppress_embeds"]
@@ -172,13 +192,13 @@ class PenguinViewMixin(Generic[ContextT]):
 
             await self.message.edit(
                 **kwargs,
-                view=self,  # pyright: ignore[reportArgumentType]
+                view=self,
                 allowed_mentions=discord.AllowedMentions.none(),
             )
             return
 
         if not interaction.response.is_done():
-            await interaction.response.edit_message(**kwargs, view=self)  # pyright: ignore[reportArgumentType]
+            await interaction.response.edit_message(**kwargs, view=self)
             return
 
         msg = "Interaction was responded to, and view does not have a message set."

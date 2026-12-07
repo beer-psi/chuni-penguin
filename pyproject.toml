@@ -41,8 +41,9 @@ jishaku = ["jishaku~=2.6", "pyotp~=2.9"]
 
 [dependency-groups]
 dev = [
-    "ruff==0.13.3",
-    "basedpyright==1.31.5",
+    "ruff~=0.17.6",
+    "ty~=1.2.0",
+    "ty-extensions>=0.4.0",
     { include-group = "test" },
 ]
 docs = [
@@ -71,6 +72,7 @@ exclude-newer = "14 days"
 certifi = false
 discord-ext-songbird = false
 winloop = "2026-10-11T00:00:00.000Z"
+ty = "2026-12-06T00:00:00.000Z"
 
 [tool.uv.pip]
 universal = true
@@ -133,8 +135,15 @@ builtins-ignorelist = ["id"]
 "bot.py" = ["E402"]
 "chunithm_net/consts.py" = ["RUF001"]
 
-[tool.basedpyright]
-typeCheckingMode = "standard"
+[tool.ty.src]
+include = ["chuni_penguin", "dbutils", "packages", "tests"]
+exclude = ["chuni_penguin/database/alembic/versions"]
+
+[tool.ty.rules]
+blanket-ignore-comment = "error"
+
+[tool.ty.analysis]
+return-type-inference = "always"
 
 [tool.pytest.ini_options]
 asyncio_default_fixture_loop_scope = "function"
