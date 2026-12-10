@@ -202948,7 +202948,7 @@
         "min_bpm": 200,
         "max_bpm": 200,
         "jacket": "9aca645476a7827a.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 160800,
@@ -202968,7 +202968,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d5d543e6c7",
                 "sdvxin": null
             },
@@ -202984,7 +202984,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン supported by ミストルティン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d501ac8965",
                 "sdvxin": null
             },
@@ -203000,7 +203000,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d5bc32bf25",
                 "sdvxin": {
                     "id": "11044",
@@ -203019,7 +203019,7 @@
                 "flick": 74,
                 "charter": "ミニミライト",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d56814da75",
                 "sdvxin": {
                     "id": "11044",
@@ -203351,7 +203351,7 @@
         "min_bpm": 160,
         "max_bpm": 160,
         "jacket": "7a02f0c5cc16c52d.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 130875,
@@ -203373,7 +203373,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d6e99ae99c",
                 "sdvxin": null
             },
@@ -203389,7 +203389,7 @@
                 "flick": 0,
                 "charter": "ミストルティン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d6ae0f1826",
                 "sdvxin": null
             },
@@ -203405,7 +203405,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d64a899231",
                 "sdvxin": {
                     "id": "11041",
@@ -203424,7 +203424,7 @@
                 "flick": 88,
                 "charter": "Meteian",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d6815b40c4",
                 "sdvxin": {
                     "id": "11041",
@@ -203454,7 +203454,7 @@
         "min_bpm": 190,
         "max_bpm": 190,
         "jacket": "62f64027ead02a9e.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 163710,
@@ -203472,7 +203472,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d78a1b56da",
                 "sdvxin": null
             },
@@ -203488,7 +203488,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d76ace52ee",
                 "sdvxin": null
             },
@@ -203504,7 +203504,7 @@
                 "flick": 0,
                 "charter": "みぞれヤナギ",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d778561f62",
                 "sdvxin": {
                     "id": "11042",
@@ -203523,7 +203523,7 @@
                 "flick": 50,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d751965141",
                 "sdvxin": {
                     "id": "11042",
@@ -203654,7 +203654,7 @@
         "min_bpm": 140,
         "max_bpm": 140,
         "jacket": "edd45fa3fc22a59e.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 142285,
@@ -203674,7 +203674,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d888a0fcc0",
                 "sdvxin": null
             },
@@ -203690,7 +203690,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d899e00dc4",
                 "sdvxin": null
             },
@@ -203706,7 +203706,7 @@
                 "flick": 0,
                 "charter": "じゃこレモン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d80bbd2465",
                 "sdvxin": {
                     "id": "11043",
@@ -203725,7 +203725,7 @@
                 "flick": 186,
                 "charter": "透明絵具",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d8a81e5d0b",
                 "sdvxin": {
                     "id": "11043",
