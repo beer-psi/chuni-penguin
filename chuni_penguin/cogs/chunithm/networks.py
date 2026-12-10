@@ -1,5 +1,6 @@
 import asyncio
 import contextlib
+import random
 from collections.abc import AsyncGenerator
 from typing import TYPE_CHECKING
 
@@ -96,6 +97,7 @@ class NetworksCog(commands.Cog, command_attrs={"hidden": True}):
                 return
 
             self.user_agents = user_agents
+            self.bot.caching_http_client.headers["user-agent"] = random.choice(self.user_agents.desktop)
 
     @_update_user_agents.error
     async def _update_user_agents_error(self, exc: BaseException):
