@@ -33,6 +33,7 @@ ChunithmVersion = Literal[
     "X-VERSE",
     "X-VERSE-X",
     "Mate",
+    "Mate PLUS",
 ]
 # Used to split old records from new records.
 CURRENT_CHUNITHM_VERSION = "Mate"

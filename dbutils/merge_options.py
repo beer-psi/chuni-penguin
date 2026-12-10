@@ -44,6 +44,7 @@ VERSIONS = [
     "X-VERSE",
     "X-VERSE-X",
     "Mate",
+    "Mate PLUS",
 ]
 WE_LEVEL_OVERRIDES = {
     8244: "分☆☆☆ (LASTMORN)",

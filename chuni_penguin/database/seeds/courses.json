@@ -5682,6 +5682,10 @@
                         "difficulty": "MAS"
                     },
                     {
+                        "song_id": 768,
+                        "difficulty": "MAS"
+                    },
+                    {
                         "song_id": 772,
                         "difficulty": "MAS"
                     },
@@ -5714,10 +5718,6 @@
                         "difficulty": "MAS"
                     },
                     {
-                        "song_id": 768,
-                        "difficulty": "MAS"
-                    },
-                    {
                         "song_id": 2589,
                         "difficulty": "MAS"
                     },
@@ -5739,6 +5739,246 @@
                 "charts": [
                     {
                         "song_id": 242,
+                        "difficulty": "MAS"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 55000,
+        "cls": "i",
+        "name": "天津集",
+        "version": "Mate PLUS",
+        "is_duplicate_track_allowed": true,
+        "life": 50,
+        "recovery_life": 10,
+        "clear_life": 1,
+        "damage_miss": 1,
+        "damage_attack": 0,
+        "damage_justice": 0,
+        "damage_jcrit": 0,
+        "tracks": [
+            {
+                "charts": [
+                    {
+                        "song_id": 2985,
+                        "difficulty": "EXP"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2370,
+                        "difficulty": "EXP"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 446,
+                        "difficulty": "MAS"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 55003,
+        "cls": "ii",
+        "name": "FREE SIZE PARADISE",
+        "version": "Mate PLUS",
+        "is_duplicate_track_allowed": true,
+        "life": 30,
+        "recovery_life": 0,
+        "clear_life": 1,
+        "damage_miss": 1,
+        "damage_attack": 0,
+        "damage_justice": 0,
+        "damage_jcrit": 0,
+        "tracks": [
+            {
+                "charts": [
+                    {
+                        "song_id": 2601,
+                        "difficulty": "MAS"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2916,
+                        "difficulty": "EXP"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2622,
+                        "difficulty": "EXP"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 55006,
+        "cls": "iii",
+        "name": "バース Set",
+        "version": "Mate PLUS",
+        "is_duplicate_track_allowed": true,
+        "life": 100,
+        "recovery_life": 0,
+        "clear_life": 1,
+        "damage_miss": 1,
+        "damage_attack": 1,
+        "damage_justice": 0,
+        "damage_jcrit": 0,
+        "tracks": [
+            {
+                "charts": [
+                    {
+                        "song_id": 2910,
+                        "difficulty": "EXP"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2688,
+                        "difficulty": "MAS"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2926,
+                        "difficulty": "MAS"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 55009,
+        "cls": "iv",
+        "name": "AKIRA YAMAOKA Set",
+        "version": "Mate PLUS",
+        "is_duplicate_track_allowed": true,
+        "life": 50,
+        "recovery_life": 10,
+        "clear_life": 1,
+        "damage_miss": 1,
+        "damage_attack": 1,
+        "damage_justice": 0,
+        "damage_jcrit": 0,
+        "tracks": [
+            {
+                "charts": [
+                    {
+                        "song_id": 256,
+                        "difficulty": "MAS"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 692,
+                        "difficulty": "MAS"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2916,
+                        "difficulty": "MAS"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 55012,
+        "cls": "v",
+        "name": "Phigros Boss Collection",
+        "version": "Mate PLUS",
+        "is_duplicate_track_allowed": true,
+        "life": 100,
+        "recovery_life": 0,
+        "clear_life": 1,
+        "damage_miss": 1,
+        "damage_attack": 1,
+        "damage_justice": 0,
+        "damage_jcrit": 0,
+        "tracks": [
+            {
+                "charts": [
+                    {
+                        "song_id": 2697,
+                        "difficulty": "MAS"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2593,
+                        "difficulty": "MAS"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2976,
+                        "difficulty": "MAS"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 55015,
+        "cls": "infinite",
+        "name": "The Three Thousand",
+        "version": "Mate PLUS",
+        "is_duplicate_track_allowed": true,
+        "life": 30,
+        "recovery_life": 10,
+        "clear_life": 1,
+        "damage_miss": 1,
+        "damage_attack": 1,
+        "damage_justice": 0,
+        "damage_jcrit": 0,
+        "tracks": [
+            {
+                "charts": [
+                    {
+                        "song_id": 180,
+                        "difficulty": "MAS"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2739,
+                        "difficulty": "MAS"
+                    }
+                ]
+            },
+            {
+                "charts": [
+                    {
+                        "song_id": 2475,
                         "difficulty": "MAS"
                     }
                 ]
