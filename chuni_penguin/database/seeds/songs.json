@@ -206369,7 +206369,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11100",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "MAS",
@@ -206385,7 +206388,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11100",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -206466,7 +206472,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11103",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "MAS",
@@ -206482,7 +206491,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11103",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -206563,7 +206575,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11085",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "MAS",
@@ -206579,7 +206594,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11085",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -206656,7 +206674,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11086",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "MAS",
@@ -206672,7 +206693,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11086",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -206755,7 +206779,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11087",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "MAS",
@@ -206771,7 +206798,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11087",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -206851,7 +206881,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11089",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "MAS",
@@ -206867,7 +206900,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11089",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -206947,7 +206983,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11090",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "MAS",
@@ -206963,7 +207002,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11090",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -207043,7 +207085,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11091",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "MAS",
@@ -207059,7 +207104,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11091",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -207442,7 +207490,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11101",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "MAS",
@@ -207458,7 +207509,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11101",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -207942,7 +207996,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11109",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "MAS",
@@ -207958,7 +208015,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11109",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -208037,7 +208097,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11083",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "MAS",
@@ -208053,7 +208116,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11083",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "ULT",
@@ -208069,7 +208135,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11083",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -208150,7 +208219,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11084",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "MAS",
@@ -208166,7 +208238,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11084",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -208641,7 +208716,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11102",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "MAS",
@@ -208657,7 +208735,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11102",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -208738,7 +208819,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11088",
+                    "end_index": ""
+                }
             },
             {
                 "difficulty": "MAS",
@@ -208754,7 +208838,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "11088",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -223713,7 +223800,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "319",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
@@ -223757,7 +223847,10 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": null
+                "sdvxin": {
+                    "id": "320",
+                    "end_index": ""
+                }
             }
         ],
         "jackets": [
