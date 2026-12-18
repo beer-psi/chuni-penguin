@@ -206369,10 +206369,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11100",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "MAS",
@@ -206388,10 +206385,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11100",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -206472,10 +206466,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11103",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "MAS",
@@ -206491,10 +206482,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11103",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -206575,10 +206563,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11085",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "MAS",
@@ -206594,10 +206579,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11085",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -206674,10 +206656,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11086",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "MAS",
@@ -206693,10 +206672,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11086",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -206779,10 +206755,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11087",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "MAS",
@@ -206798,10 +206771,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11087",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -206881,10 +206851,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11089",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "MAS",
@@ -206900,10 +206867,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11089",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -206983,10 +206947,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11090",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "MAS",
@@ -207002,10 +206963,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11090",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -207085,10 +207043,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11091",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "MAS",
@@ -207104,10 +207059,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11091",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -207441,7 +207393,8 @@
         "is_hidden_on_chuninet": false,
         "duration": 128750,
         "aliases": [
-            "Ukiyo-e Yokocho"
+            "Ukiyo-e Yokocho",
+            "ukiyoe"
         ],
         "charts": [
             {
@@ -207490,10 +207443,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11101",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "MAS",
@@ -207509,10 +207459,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11101",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -207547,7 +207494,8 @@
         "is_hidden_on_chuninet": false,
         "duration": 138000,
         "aliases": [
-            "Twilight Archive"
+            "Twilight Archive",
+            "Hakumei Archive"
         ],
         "charts": [
             {
@@ -207647,7 +207595,9 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 139578,
-        "aliases": [],
+        "aliases": [
+            "Meiou"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -207947,7 +207897,8 @@
         "is_hidden_on_chuninet": false,
         "duration": 162187,
         "aliases": [
-            "A Hundred Thousand Years of Solitude"
+            "A Hundred Thousand Years of Solitude",
+            "Juuman'nen no Kodoku"
         ],
         "charts": [
             {
@@ -207996,10 +207947,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11109",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "MAS",
@@ -208015,10 +207963,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11109",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -208097,10 +208042,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11083",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "MAS",
@@ -208116,10 +208058,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11083",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "ULT",
@@ -208135,10 +208074,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11083",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -208219,10 +208155,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11084",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "MAS",
@@ -208238,10 +208171,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11084",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -208470,7 +208400,10 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 153000,
-        "aliases": [],
+        "aliases": [
+            "Riot in the System feat. Yashiro Kizuku",
+            "Riot in the System"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -208668,7 +208601,9 @@
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 160645,
-        "aliases": [],
+        "aliases": [
+            "furioso"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -208716,10 +208651,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11102",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "MAS",
@@ -208735,10 +208667,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11102",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -208819,10 +208748,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11088",
-                    "end_index": ""
-                }
+                "sdvxin": null
             },
             {
                 "difficulty": "MAS",
@@ -208838,10 +208764,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "11088",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -208970,7 +208893,8 @@
         "is_hidden_on_chuninet": false,
         "duration": 140400,
         "aliases": [
-            "REO"
+            "REO",
+            "RiZiNG ENERZY"
         ],
         "charts": [
             {
@@ -223800,10 +223724,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "319",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
@@ -223847,10 +223768,7 @@
                 "version": null,
                 "available": true,
                 "tachi_chart_id": null,
-                "sdvxin": {
-                    "id": "320",
-                    "end_index": ""
-                }
+                "sdvxin": null
             }
         ],
         "jackets": [
