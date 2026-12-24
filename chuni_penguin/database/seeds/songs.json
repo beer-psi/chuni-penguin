@@ -202148,11 +202148,13 @@
         "min_bpm": 208,
         "max_bpm": 208,
         "jacket": "aa2c01242c3faf4e.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 137307,
-        "aliases": [],
+        "aliases": [
+            "it's called aura bruh"
+        ],
         "charts": [
             {
                 "difficulty": "BAS",
@@ -202166,7 +202168,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d9f74bb78a",
                 "sdvxin": null
             },
@@ -202182,7 +202184,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d91616dd4b",
                 "sdvxin": null
             },
@@ -202198,7 +202200,7 @@
                 "flick": 0,
                 "charter": "じゃこレモン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d9d7d96d67",
                 "sdvxin": {
                     "id": "11045",
@@ -202217,7 +202219,7 @@
                 "flick": 63,
                 "charter": "Jack",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2d9d0f655d1",
                 "sdvxin": {
                     "id": "11045",
@@ -202247,7 +202249,7 @@
         "min_bpm": 128,
         "max_bpm": 128,
         "jacket": "4dfb09327c688bb1.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 148593,
@@ -202265,7 +202267,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2db453fcbd3",
                 "sdvxin": null
             },
@@ -202281,7 +202283,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2dbeca7104f",
                 "sdvxin": null
             },
@@ -202297,7 +202299,7 @@
                 "flick": 0,
                 "charter": "じゃこレモン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2dbfd9217a3",
                 "sdvxin": {
                     "id": "11046",
@@ -202316,7 +202318,7 @@
                 "flick": 168,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2db72364e52",
                 "sdvxin": {
                     "id": "11046",
@@ -202346,7 +202348,7 @@
         "min_bpm": 154,
         "max_bpm": 208,
         "jacket": "443e84680d28fb30.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 149842,
@@ -202364,7 +202366,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2dbb8bd7a41",
                 "sdvxin": null
             },
@@ -202380,7 +202382,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2db53074d2e",
                 "sdvxin": null
             },
@@ -202396,7 +202398,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2dbd43e5df1",
                 "sdvxin": {
                     "id": "11047",
@@ -202415,7 +202417,7 @@
                 "flick": 82,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2dbffaa0029",
                 "sdvxin": {
                     "id": "11047",
@@ -202445,7 +202447,7 @@
         "min_bpm": 90,
         "max_bpm": 360,
         "jacket": "79151b018f0d8c7f.jpg",
-        "available": false,
+        "available": true,
         "removed": false,
         "is_hidden_on_chuninet": false,
         "duration": 120333,
@@ -202463,7 +202465,7 @@
                 "flick": 0,
                 "charter": "イノシカ提灯",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2dcbc2c404e",
                 "sdvxin": null
             },
@@ -202479,7 +202481,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2dcef0aeebd",
                 "sdvxin": null
             },
@@ -202495,7 +202497,7 @@
                 "flick": 0,
                 "charter": "ロシェ＠ペンギン",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2dc714bea33",
                 "sdvxin": {
                     "id": "11048",
@@ -202514,7 +202516,7 @@
                 "flick": 27,
                 "charter": "ミニミライト@突撃！突撃ぃ～！",
                 "version": null,
-                "available": false,
+                "available": true,
                 "tachi_chart_id": "C1a15f2ae2dcfe6e20db",
                 "sdvxin": {
                     "id": "11048",
