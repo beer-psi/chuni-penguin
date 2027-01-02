@@ -39,9 +39,9 @@ jobs:
           cp bot.example.ini bot.ini
           sed -i 's/# chunirec_token = <token>/chunirec_token = ${{ secrets.CHUNIREC_TOKEN }}/' bot.ini
 
-      - name: "Update chunirec IDs"
-        run: |
-          uv run python -m dbutils update chunirec
+      # - name: "Update chunirec IDs"
+      #   run: |
+      #     uv run python -m dbutils update chunirec
 
       - name: "Update song jacket lookup"
         run: |
